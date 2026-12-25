@@ -153,6 +153,7 @@ def finish_chart(paths: Floats, target: float | None = None) -> go.Figure:
             text=f"{label} ₹{value:,.0f}" if label == "Your target" else label,
             showarrow=False,
             font={"color": INK, "size": 13},
+            bgcolor="white",  # so the target line never crosses another label
         )
     fig.update_xaxes(tickprefix="₹", tickformat=",.0f")
     fig.update_yaxes(tickformat=".0%")

@@ -6,6 +6,8 @@ One price target is a guess. A range from 5,000 simulated years tells you what's
 project estimates drift and volatility from daily returns, simulates geometric Brownian motion paths
 in one NumPy array, and plots the 5th, 50th and 95th percentile band.
 
+**[Open the live app](https://monte-carlo-price-simulator-cufdm4luq76oca9vdlhp5p.streamlit.app/)**
+
 ![RELIANCE: simulated range for one year](docs/simulation.png)
 
 ## Result
